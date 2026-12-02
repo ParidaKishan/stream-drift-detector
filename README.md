@@ -40,3 +40,7 @@ python -m unittest discover tests
 Kafka (optional, not really tested): `docker compose up -d`, `pip install -r requirements-kafka.txt`, then `scripts/produce_to_kafka.py` in one terminal and `python -m drift_detector --source kafka` in another.
 
 TODO: rolling baseline for seasonal data, FDR correction when there are lots of columns.
+
+## paper
+
+wrote up the method and results as a short paper: [docs/paper.pdf](docs/paper.pdf)
